@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Country Compare</string>
+    <string name="title_activity_main">Country Compare</string>
+    <string name="package_name">com.countrycompare.app</string>
+    <string name="custom_url_scheme">com.countrycompare.app</string>
+</resources>

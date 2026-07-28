@@ -1,0 +1,2502 @@
+{
+  "AFG": {
+    "defenseBudget": 21520160357,
+    "activePersonnel": 79055,
+    "reservePersonnel": 34745,
+    "tanks": 376,
+    "aircraft": 167,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 8
+  },
+  "ALA": {
+    "defenseBudget": 16717599,
+    "activePersonnel": 53,
+    "reservePersonnel": 36,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ALB": {
+    "defenseBudget": 1696139086,
+    "activePersonnel": 1911,
+    "reservePersonnel": 344,
+    "tanks": 13,
+    "aircraft": 8,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "DZA": {
+    "defenseBudget": 23652915166,
+    "activePersonnel": 87543,
+    "reservePersonnel": 77651,
+    "tanks": 90,
+    "aircraft": 176,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 8
+  },
+  "ASM": {
+    "defenseBudget": 20367824,
+    "activePersonnel": 33,
+    "reservePersonnel": 29,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "AND": {
+    "defenseBudget": 23424852,
+    "activePersonnel": 106,
+    "reservePersonnel": 12,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "AGO": {
+    "defenseBudget": 3725721060,
+    "activePersonnel": 54578,
+    "reservePersonnel": 5855,
+    "tanks": 276,
+    "aircraft": 119,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 5
+  },
+  "AIA": {
+    "defenseBudget": 7156180,
+    "activePersonnel": 18,
+    "reservePersonnel": 12,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ATA": {
+    "defenseBudget": 440206,
+    "activePersonnel": 1,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ATG": {
+    "defenseBudget": 19903038,
+    "activePersonnel": 194,
+    "reservePersonnel": 170,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ARG": {
+    "defenseBudget": 23086046813,
+    "activePersonnel": 84783,
+    "reservePersonnel": 77965,
+    "tanks": 429,
+    "aircraft": 245,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 12
+  },
+  "ARM": {
+    "defenseBudget": 596075875,
+    "activePersonnel": 4663,
+    "reservePersonnel": 3714,
+    "tanks": 16,
+    "aircraft": 8,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ABW": {
+    "defenseBudget": 60391046,
+    "activePersonnel": 236,
+    "reservePersonnel": 148,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "AUS": {
+    "defenseBudget": 14031237845,
+    "activePersonnel": 54701,
+    "reservePersonnel": 39396,
+    "tanks": 281,
+    "aircraft": 86,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "AUT": {
+    "defenseBudget": 3673921870,
+    "activePersonnel": 14181,
+    "reservePersonnel": 10486,
+    "tanks": 33,
+    "aircraft": 30,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "AZE": {
+    "defenseBudget": 1620225511,
+    "activePersonnel": 21347,
+    "reservePersonnel": 2290,
+    "tanks": 34,
+    "aircraft": 50,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "BHS": {
+    "defenseBudget": 112000838,
+    "activePersonnel": 330,
+    "reservePersonnel": 297,
+    "tanks": 3,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BHR": {
+    "defenseBudget": 483939210,
+    "activePersonnel": 1768,
+    "reservePersonnel": 1532,
+    "tanks": 10,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BGD": {
+    "defenseBudget": 53066000174,
+    "activePersonnel": 151117,
+    "reservePersonnel": 136669,
+    "tanks": 1561,
+    "aircraft": 426,
+    "submarines": 11,
+    "nuclearWarheads": 0,
+    "stealthFighters": 21
+  },
+  "BRB": {
+    "defenseBudget": 96064114,
+    "activePersonnel": 455,
+    "reservePersonnel": 136,
+    "tanks": 2,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BLR": {
+    "defenseBudget": 3087656733,
+    "activePersonnel": 14719,
+    "reservePersonnel": 11428,
+    "tanks": 46,
+    "aircraft": 17,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BEL": {
+    "defenseBudget": 3893004042,
+    "activePersonnel": 7414,
+    "reservePersonnel": 2522,
+    "tanks": 116,
+    "aircraft": 12,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BLZ": {
+    "defenseBudget": 60024709,
+    "activePersonnel": 388,
+    "reservePersonnel": 5,
+    "tanks": 4,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BEN": {
+    "defenseBudget": 1666440610,
+    "activePersonnel": 26807,
+    "reservePersonnel": 2716,
+    "tanks": 19,
+    "aircraft": 15,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BMU": {
+    "defenseBudget": 37151576,
+    "activePersonnel": 54,
+    "reservePersonnel": 2,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BTN": {
+    "defenseBudget": 273545623,
+    "activePersonnel": 1638,
+    "reservePersonnel": 220,
+    "tanks": 3,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BOL": {
+    "defenseBudget": 1359916919,
+    "activePersonnel": 6515,
+    "reservePersonnel": 1798,
+    "tanks": 57,
+    "aircraft": 57,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "BES": {
+    "defenseBudget": 1856540,
+    "activePersonnel": 35,
+    "reservePersonnel": 16,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BIH": {
+    "defenseBudget": 431406686,
+    "activePersonnel": 7596,
+    "reservePersonnel": 6280,
+    "tanks": 16,
+    "aircraft": 17,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BWA": {
+    "defenseBudget": 1253727136,
+    "activePersonnel": 1294,
+    "reservePersonnel": 838,
+    "tanks": 10,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BVT": {
+    "defenseBudget": 465999338,
+    "activePersonnel": 1667,
+    "reservePersonnel": 1363,
+    "tanks": 10,
+    "aircraft": 5,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BRA": {
+    "defenseBudget": 107691245629,
+    "activePersonnel": 278976,
+    "reservePersonnel": 176943,
+    "tanks": 2249,
+    "aircraft": 936,
+    "submarines": 8,
+    "nuclearWarheads": 0,
+    "stealthFighters": 46
+  },
+  "IOT": {
+    "defenseBudget": 934847,
+    "activePersonnel": 4,
+    "reservePersonnel": 3,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "UMI": {
+    "defenseBudget": 176526,
+    "activePersonnel": 0,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "VGB": {
+    "defenseBudget": 3144384,
+    "activePersonnel": 64,
+    "reservePersonnel": 25,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "VIR": {
+    "defenseBudget": 25622761,
+    "activePersonnel": 67,
+    "reservePersonnel": 53,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BRN": {
+    "defenseBudget": 76071237,
+    "activePersonnel": 531,
+    "reservePersonnel": 70,
+    "tanks": 3,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "BGR": {
+    "defenseBudget": 904213365,
+    "activePersonnel": 9200,
+    "reservePersonnel": 3498,
+    "tanks": 24,
+    "aircraft": 26,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "BFA": {
+    "defenseBudget": 2917139689,
+    "activePersonnel": 28981,
+    "reservePersonnel": 5553,
+    "tanks": 186,
+    "aircraft": 40,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "BDI": {
+    "defenseBudget": 6861563878,
+    "activePersonnel": 10828,
+    "reservePersonnel": 8044,
+    "tanks": 108,
+    "aircraft": 20,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "KHM": {
+    "defenseBudget": 2353149533,
+    "activePersonnel": 15658,
+    "reservePersonnel": 14794,
+    "tanks": 115,
+    "aircraft": 67,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "CMR": {
+    "defenseBudget": 3659715989,
+    "activePersonnel": 35400,
+    "reservePersonnel": 30143,
+    "tanks": 175,
+    "aircraft": 80,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "CAN": {
+    "defenseBudget": 20333927519,
+    "activePersonnel": 23586,
+    "reservePersonnel": 7571,
+    "tanks": 132,
+    "aircraft": 53,
+    "submarines": 3,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "CPV": {
+    "defenseBudget": 94776341,
+    "activePersonnel": 1088,
+    "reservePersonnel": 520,
+    "tanks": 4,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CYM": {
+    "defenseBudget": 31627435,
+    "activePersonnel": 154,
+    "reservePersonnel": 138,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CAF": {
+    "defenseBudget": 1311694672,
+    "activePersonnel": 8458,
+    "reservePersonnel": 2647,
+    "tanks": 35,
+    "aircraft": 16,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TCD": {
+    "defenseBudget": 6074222420,
+    "activePersonnel": 15412,
+    "reservePersonnel": 10226,
+    "tanks": 120,
+    "aircraft": 91,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "CHL": {
+    "defenseBudget": 2937694197,
+    "activePersonnel": 34634,
+    "reservePersonnel": 33087,
+    "tanks": 78,
+    "aircraft": 28,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "CHN": {
+    "defenseBudget": 225000000000,
+    "activePersonnel": 2000000,
+    "reservePersonnel": 510000,
+    "tanks": 4950,
+    "aircraft": 3284,
+    "submarines": 78,
+    "nuclearWarheads": 410,
+    "stealthFighters": 150
+  },
+  "CXR": {
+    "defenseBudget": 665086,
+    "activePersonnel": 2,
+    "reservePersonnel": 1,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CCK": {
+    "defenseBudget": 160529,
+    "activePersonnel": 1,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "COL": {
+    "defenseBudget": 26138507215,
+    "activePersonnel": 126386,
+    "reservePersonnel": 60857,
+    "tanks": 157,
+    "aircraft": 166,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 8
+  },
+  "COM": {
+    "defenseBudget": 442828561,
+    "activePersonnel": 2065,
+    "reservePersonnel": 888,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "COG": {
+    "defenseBudget": 2976948513,
+    "activePersonnel": 6523,
+    "reservePersonnel": 4707,
+    "tanks": 30,
+    "aircraft": 31,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "COD": {
+    "defenseBudget": 30889870755,
+    "activePersonnel": 107880,
+    "reservePersonnel": 58230,
+    "tanks": 870,
+    "aircraft": 426,
+    "submarines": 3,
+    "nuclearWarheads": 0,
+    "stealthFighters": 21
+  },
+  "COK": {
+    "defenseBudget": 10601955,
+    "activePersonnel": 9,
+    "reservePersonnel": 2,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CRI": {
+    "defenseBudget": 844858227,
+    "activePersonnel": 11478,
+    "reservePersonnel": 2629,
+    "tanks": 10,
+    "aircraft": 21,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "HRV": {
+    "defenseBudget": 700585194,
+    "activePersonnel": 7889,
+    "reservePersonnel": 7707,
+    "tanks": 31,
+    "aircraft": 16,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CUB": {
+    "defenseBudget": 3717234728,
+    "activePersonnel": 23469,
+    "reservePersonnel": 2300,
+    "tanks": 85,
+    "aircraft": 41,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "CUW": {
+    "defenseBudget": 16276916,
+    "activePersonnel": 275,
+    "reservePersonnel": 152,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CYP": {
+    "defenseBudget": 581596703,
+    "activePersonnel": 1546,
+    "reservePersonnel": 1192,
+    "tanks": 8,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "CZE": {
+    "defenseBudget": 3302242317,
+    "activePersonnel": 7208,
+    "reservePersonnel": 4810,
+    "tanks": 24,
+    "aircraft": 60,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "DNK": {
+    "defenseBudget": 3265003918,
+    "activePersonnel": 8143,
+    "reservePersonnel": 4532,
+    "tanks": 26,
+    "aircraft": 29,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "DJI": {
+    "defenseBudget": 480784952,
+    "activePersonnel": 1829,
+    "reservePersonnel": 997,
+    "tanks": 8,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "DMA": {
+    "defenseBudget": 40479970,
+    "activePersonnel": 89,
+    "reservePersonnel": 32,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "DOM": {
+    "defenseBudget": 4626557453,
+    "activePersonnel": 26041,
+    "reservePersonnel": 4182,
+    "tanks": 84,
+    "aircraft": 40,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "ECU": {
+    "defenseBudget": 5753363596,
+    "activePersonnel": 30026,
+    "reservePersonnel": 1478,
+    "tanks": 105,
+    "aircraft": 77,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "EGY": {
+    "defenseBudget": 59730418494,
+    "activePersonnel": 55977,
+    "reservePersonnel": 49542,
+    "tanks": 839,
+    "aircraft": 110,
+    "submarines": 6,
+    "nuclearWarheads": 0,
+    "stealthFighters": 5
+  },
+  "SLV": {
+    "defenseBudget": 2937719716,
+    "activePersonnel": 8046,
+    "reservePersonnel": 4102,
+    "tanks": 58,
+    "aircraft": 17,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GNQ": {
+    "defenseBudget": 192989460,
+    "activePersonnel": 3374,
+    "reservePersonnel": 22,
+    "tanks": 2,
+    "aircraft": 5,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ERI": {
+    "defenseBudget": 570337231,
+    "activePersonnel": 4931,
+    "reservePersonnel": 2076,
+    "tanks": 33,
+    "aircraft": 10,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "EST": {
+    "defenseBudget": 244916975,
+    "activePersonnel": 2477,
+    "reservePersonnel": 1742,
+    "tanks": 6,
+    "aircraft": 5,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ETH": {
+    "defenseBudget": 36524234415,
+    "activePersonnel": 73473,
+    "reservePersonnel": 67401,
+    "tanks": 1208,
+    "aircraft": 332,
+    "submarines": 11,
+    "nuclearWarheads": 0,
+    "stealthFighters": 16
+  },
+  "FLK": {
+    "defenseBudget": 946479,
+    "activePersonnel": 5,
+    "reservePersonnel": 3,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "FRO": {
+    "defenseBudget": 6225547,
+    "activePersonnel": 65,
+    "reservePersonnel": 7,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "FJI": {
+    "defenseBudget": 513769101,
+    "activePersonnel": 999,
+    "reservePersonnel": 318,
+    "tanks": 2,
+    "aircraft": 4,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "FIN": {
+    "defenseBudget": 2818960501,
+    "activePersonnel": 13714,
+    "reservePersonnel": 7831,
+    "tanks": 45,
+    "aircraft": 16,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "FRA": {
+    "defenseBudget": 33340011078,
+    "activePersonnel": 101865,
+    "reservePersonnel": 92058,
+    "tanks": 196,
+    "aircraft": 130,
+    "submarines": 6,
+    "nuclearWarheads": 4317,
+    "stealthFighters": 6
+  },
+  "GUF": {
+    "defenseBudget": 88339547,
+    "activePersonnel": 316,
+    "reservePersonnel": 267,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "PYF": {
+    "defenseBudget": 66910779,
+    "activePersonnel": 266,
+    "reservePersonnel": 196,
+    "tanks": 2,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ATF": {
+    "defenseBudget": 17629,
+    "activePersonnel": 0,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GAB": {
+    "defenseBudget": 726931598,
+    "activePersonnel": 2325,
+    "reservePersonnel": 412,
+    "tanks": 11,
+    "aircraft": 12,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GMB": {
+    "defenseBudget": 846229404,
+    "activePersonnel": 5485,
+    "reservePersonnel": 4516,
+    "tanks": 18,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GEO": {
+    "defenseBudget": 1359518665,
+    "activePersonnel": 3793,
+    "reservePersonnel": 86,
+    "tanks": 35,
+    "aircraft": 16,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "DEU": {
+    "defenseBudget": 33268156270,
+    "activePersonnel": 103078,
+    "reservePersonnel": 84792,
+    "tanks": 197,
+    "aircraft": 366,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 18
+  },
+  "GHA": {
+    "defenseBudget": 13356722445,
+    "activePersonnel": 46743,
+    "reservePersonnel": 16076,
+    "tanks": 179,
+    "aircraft": 62,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "GIB": {
+    "defenseBudget": 6386358,
+    "activePersonnel": 65,
+    "reservePersonnel": 2,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GRC": {
+    "defenseBudget": 2347922838,
+    "activePersonnel": 20197,
+    "reservePersonnel": 15017,
+    "tanks": 95,
+    "aircraft": 27,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "GRL": {
+    "defenseBudget": 12603159,
+    "activePersonnel": 67,
+    "reservePersonnel": 39,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GRD": {
+    "defenseBudget": 41090508,
+    "activePersonnel": 246,
+    "reservePersonnel": 40,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GLP": {
+    "defenseBudget": 213686750,
+    "activePersonnel": 540,
+    "reservePersonnel": 15,
+    "tanks": 2,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GUM": {
+    "defenseBudget": 49823199,
+    "activePersonnel": 137,
+    "reservePersonnel": 38,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GTM": {
+    "defenseBudget": 3605627124,
+    "activePersonnel": 17587,
+    "reservePersonnel": 590,
+    "tanks": 122,
+    "aircraft": 47,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "GGY": {
+    "defenseBudget": 11608908,
+    "activePersonnel": 51,
+    "reservePersonnel": 42,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GIN": {
+    "defenseBudget": 1449191933,
+    "activePersonnel": 15428,
+    "reservePersonnel": 11473,
+    "tanks": 40,
+    "aircraft": 58,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "GNB": {
+    "defenseBudget": 1165062693,
+    "activePersonnel": 2422,
+    "reservePersonnel": 133,
+    "tanks": 18,
+    "aircraft": 8,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "GUY": {
+    "defenseBudget": 307432648,
+    "activePersonnel": 1333,
+    "reservePersonnel": 29,
+    "tanks": 2,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "HTI": {
+    "defenseBudget": 4681548534,
+    "activePersonnel": 9997,
+    "reservePersonnel": 9974,
+    "tanks": 86,
+    "aircraft": 31,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "HMD": {
+    "defenseBudget": 593309936,
+    "activePersonnel": 650,
+    "reservePersonnel": 289,
+    "tanks": 4,
+    "aircraft": 4,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "VAT": {
+    "defenseBudget": 81951,
+    "activePersonnel": 1,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "HND": {
+    "defenseBudget": 5763180117,
+    "activePersonnel": 22833,
+    "reservePersonnel": 16712,
+    "tanks": 33,
+    "aircraft": 47,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "HKG": {
+    "defenseBudget": 4158287200,
+    "activePersonnel": 18143,
+    "reservePersonnel": 13756,
+    "tanks": 61,
+    "aircraft": 42,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "HUN": {
+    "defenseBudget": 4466050510,
+    "activePersonnel": 16896,
+    "reservePersonnel": 7467,
+    "tanks": 28,
+    "aircraft": 24,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "ISL": {
+    "defenseBudget": 138831653,
+    "activePersonnel": 869,
+    "reservePersonnel": 614,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "IND": {
+    "defenseBudget": 630920884652,
+    "activePersonnel": 910335,
+    "reservePersonnel": 193487,
+    "tanks": 2918,
+    "aircraft": 2927,
+    "submarines": 28,
+    "nuclearWarheads": 1827,
+    "stealthFighters": 146
+  },
+  "IDN": {
+    "defenseBudget": 154121640788,
+    "activePersonnel": 362226,
+    "reservePersonnel": 21176,
+    "tanks": 346,
+    "aircraft": 863,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 43
+  },
+  "CIV": {
+    "defenseBudget": 6488622654,
+    "activePersonnel": 47327,
+    "reservePersonnel": 29939,
+    "tanks": 98,
+    "aircraft": 150,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 7
+  },
+  "IRN": {
+    "defenseBudget": 11096505334,
+    "activePersonnel": 196802,
+    "reservePersonnel": 191117,
+    "tanks": 428,
+    "aircraft": 236,
+    "submarines": 5,
+    "nuclearWarheads": 0,
+    "stealthFighters": 11
+  },
+  "IRQ": {
+    "defenseBudget": 4908718662,
+    "activePersonnel": 58228,
+    "reservePersonnel": 9618,
+    "tanks": 77,
+    "aircraft": 197,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 9
+  },
+  "IRL": {
+    "defenseBudget": 891666606,
+    "activePersonnel": 11007,
+    "reservePersonnel": 2686,
+    "tanks": 5,
+    "aircraft": 13,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "IMN": {
+    "defenseBudget": 21610792,
+    "activePersonnel": 180,
+    "reservePersonnel": 63,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ISR": {
+    "defenseBudget": 4617183424,
+    "activePersonnel": 20878,
+    "reservePersonnel": 1631,
+    "tanks": 68,
+    "aircraft": 29,
+    "submarines": 0,
+    "nuclearWarheads": 1843,
+    "stealthFighters": 1
+  },
+  "ITA": {
+    "defenseBudget": 15228884105,
+    "activePersonnel": 72124,
+    "reservePersonnel": 16813,
+    "tanks": 581,
+    "aircraft": 175,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 8
+  },
+  "JAM": {
+    "defenseBudget": 1428129673,
+    "activePersonnel": 5269,
+    "reservePersonnel": 1844,
+    "tanks": 21,
+    "aircraft": 15,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "JPN": {
+    "defenseBudget": 58656292115,
+    "activePersonnel": 233730,
+    "reservePersonnel": 196177,
+    "tanks": 152,
+    "aircraft": 257,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 12
+  },
+  "JEY": {
+    "defenseBudget": 11069981,
+    "activePersonnel": 132,
+    "reservePersonnel": 126,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "JOR": {
+    "defenseBudget": 4132871115,
+    "activePersonnel": 7742,
+    "reservePersonnel": 4826,
+    "tanks": 95,
+    "aircraft": 56,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "KAZ": {
+    "defenseBudget": 7407181012,
+    "activePersonnel": 29601,
+    "reservePersonnel": 23993,
+    "tanks": 199,
+    "aircraft": 94,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "KEN": {
+    "defenseBudget": 31765139043,
+    "activePersonnel": 109601,
+    "reservePersonnel": 10934,
+    "tanks": 293,
+    "aircraft": 280,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 14
+  },
+  "KIR": {
+    "defenseBudget": 37778102,
+    "activePersonnel": 178,
+    "reservePersonnel": 93,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "KWT": {
+    "defenseBudget": 1497580175,
+    "activePersonnel": 6233,
+    "reservePersonnel": 4930,
+    "tanks": 33,
+    "aircraft": 18,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "KGZ": {
+    "defenseBudget": 1992696871,
+    "activePersonnel": 10081,
+    "reservePersonnel": 8978,
+    "tanks": 68,
+    "aircraft": 24,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "LAO": {
+    "defenseBudget": 2984650694,
+    "activePersonnel": 7987,
+    "reservePersonnel": 4990,
+    "tanks": 19,
+    "aircraft": 42,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "LVA": {
+    "defenseBudget": 229776545,
+    "activePersonnel": 2907,
+    "reservePersonnel": 433,
+    "tanks": 11,
+    "aircraft": 10,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LBN": {
+    "defenseBudget": 911070384,
+    "activePersonnel": 8783,
+    "reservePersonnel": 6972,
+    "tanks": 43,
+    "aircraft": 7,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LSO": {
+    "defenseBudget": 1026840762,
+    "activePersonnel": 1516,
+    "reservePersonnel": 1160,
+    "tanks": 14,
+    "aircraft": 6,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LBR": {
+    "defenseBudget": 595089469,
+    "activePersonnel": 9408,
+    "reservePersonnel": 3738,
+    "tanks": 26,
+    "aircraft": 10,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LBY": {
+    "defenseBudget": 2649491507,
+    "activePersonnel": 4350,
+    "reservePersonnel": 1667,
+    "tanks": 55,
+    "aircraft": 15,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LIE": {
+    "defenseBudget": 9993334,
+    "activePersonnel": 63,
+    "reservePersonnel": 1,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LTU": {
+    "defenseBudget": 349972531,
+    "activePersonnel": 6758,
+    "reservePersonnel": 3383,
+    "tanks": 25,
+    "aircraft": 10,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LUX": {
+    "defenseBudget": 260321267,
+    "activePersonnel": 1352,
+    "reservePersonnel": 666,
+    "tanks": 2,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MAC": {
+    "defenseBudget": 321863277,
+    "activePersonnel": 1020,
+    "reservePersonnel": 456,
+    "tanks": 6,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MKD": {
+    "defenseBudget": 573813123,
+    "activePersonnel": 1664,
+    "reservePersonnel": 916,
+    "tanks": 3,
+    "aircraft": 10,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MDG": {
+    "defenseBudget": 9506482466,
+    "activePersonnel": 38351,
+    "reservePersonnel": 32593,
+    "tanks": 32,
+    "aircraft": 60,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "MWI": {
+    "defenseBudget": 5923549005,
+    "activePersonnel": 18331,
+    "reservePersonnel": 7336,
+    "tanks": 183,
+    "aircraft": 73,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "MYS": {
+    "defenseBudget": 18385687093,
+    "activePersonnel": 43236,
+    "reservePersonnel": 39693,
+    "tanks": 48,
+    "aircraft": 181,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 9
+  },
+  "MDV": {
+    "defenseBudget": 218656300,
+    "activePersonnel": 448,
+    "reservePersonnel": 429,
+    "tanks": 3,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MLI": {
+    "defenseBudget": 9466469582,
+    "activePersonnel": 16006,
+    "reservePersonnel": 11751,
+    "tanks": 143,
+    "aircraft": 29,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "MLT": {
+    "defenseBudget": 249477575,
+    "activePersonnel": 554,
+    "reservePersonnel": 543,
+    "tanks": 1,
+    "aircraft": 1,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MHL": {
+    "defenseBudget": 9798774,
+    "activePersonnel": 120,
+    "reservePersonnel": 118,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MTQ": {
+    "defenseBudget": 140801192,
+    "activePersonnel": 832,
+    "reservePersonnel": 334,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MRT": {
+    "defenseBudget": 2353263440,
+    "activePersonnel": 3382,
+    "reservePersonnel": 62,
+    "tanks": 31,
+    "aircraft": 25,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "MUS": {
+    "defenseBudget": 499631613,
+    "activePersonnel": 1913,
+    "reservePersonnel": 302,
+    "tanks": 3,
+    "aircraft": 6,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MYT": {
+    "defenseBudget": 120149183,
+    "activePersonnel": 433,
+    "reservePersonnel": 420,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MEX": {
+    "defenseBudget": 33572044253,
+    "activePersonnel": 207474,
+    "reservePersonnel": 13416,
+    "tanks": 794,
+    "aircraft": 380,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 19
+  },
+  "FSM": {
+    "defenseBudget": 36691177,
+    "activePersonnel": 186,
+    "reservePersonnel": 22,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MDA": {
+    "defenseBudget": 685188750,
+    "activePersonnel": 6435,
+    "reservePersonnel": 4506,
+    "tanks": 6,
+    "aircraft": 6,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MCO": {
+    "defenseBudget": 7233112,
+    "activePersonnel": 21,
+    "reservePersonnel": 3,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MNG": {
+    "defenseBudget": 935293976,
+    "activePersonnel": 4765,
+    "reservePersonnel": 3865,
+    "tanks": 10,
+    "aircraft": 8,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MNE": {
+    "defenseBudget": 275857504,
+    "activePersonnel": 480,
+    "reservePersonnel": 334,
+    "tanks": 0,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MSR": {
+    "defenseBudget": 1753270,
+    "activePersonnel": 10,
+    "reservePersonnel": 7,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MAR": {
+    "defenseBudget": 13364145958,
+    "activePersonnel": 84603,
+    "reservePersonnel": 72333,
+    "tanks": 171,
+    "aircraft": 68,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "MOZ": {
+    "defenseBudget": 3454383058,
+    "activePersonnel": 77193,
+    "reservePersonnel": 52194,
+    "tanks": 38,
+    "aircraft": 53,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "MMR": {
+    "defenseBudget": 15495666401,
+    "activePersonnel": 126552,
+    "reservePersonnel": 101114,
+    "tanks": 324,
+    "aircraft": 229,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 11
+  },
+  "NAM": {
+    "defenseBudget": 784052538,
+    "activePersonnel": 4052,
+    "reservePersonnel": 893,
+    "tanks": 9,
+    "aircraft": 14,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "NRU": {
+    "defenseBudget": 5522339,
+    "activePersonnel": 17,
+    "reservePersonnel": 6,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "NPL": {
+    "defenseBudget": 15931950500,
+    "activePersonnel": 53400,
+    "reservePersonnel": 42652,
+    "tanks": 252,
+    "aircraft": 159,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 7
+  },
+  "NLD": {
+    "defenseBudget": 7359252421,
+    "activePersonnel": 29078,
+    "reservePersonnel": 5264,
+    "tanks": 65,
+    "aircraft": 22,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "NCL": {
+    "defenseBudget": 34963974,
+    "activePersonnel": 177,
+    "reservePersonnel": 38,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "NZL": {
+    "defenseBudget": 2563081495,
+    "activePersonnel": 3477,
+    "reservePersonnel": 3285,
+    "tanks": 38,
+    "aircraft": 28,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "NIC": {
+    "defenseBudget": 3521782525,
+    "activePersonnel": 6487,
+    "reservePersonnel": 906,
+    "tanks": 47,
+    "aircraft": 18,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "NER": {
+    "defenseBudget": 12901727288,
+    "activePersonnel": 47028,
+    "reservePersonnel": 16669,
+    "tanks": 183,
+    "aircraft": 102,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 5
+  },
+  "NGA": {
+    "defenseBudget": 114252388684,
+    "activePersonnel": 135998,
+    "reservePersonnel": 12467,
+    "tanks": 450,
+    "aircraft": 1068,
+    "submarines": 6,
+    "nuclearWarheads": 0,
+    "stealthFighters": 53
+  },
+  "NIU": {
+    "defenseBudget": 499913,
+    "activePersonnel": 2,
+    "reservePersonnel": 1,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "NFK": {
+    "defenseBudget": 1345378,
+    "activePersonnel": 5,
+    "reservePersonnel": 3,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "PRK": {
+    "defenseBudget": 9200535284,
+    "activePersonnel": 19115,
+    "reservePersonnel": 17458,
+    "tanks": 161,
+    "aircraft": 63,
+    "submarines": 0,
+    "nuclearWarheads": 4545,
+    "stealthFighters": 3
+  },
+  "MNP": {
+    "defenseBudget": 20593510,
+    "activePersonnel": 84,
+    "reservePersonnel": 3,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "NOR": {
+    "defenseBudget": 601025242,
+    "activePersonnel": 7084,
+    "reservePersonnel": 1421,
+    "tanks": 11,
+    "aircraft": 28,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "OMN": {
+    "defenseBudget": 1179037431,
+    "activePersonnel": 7611,
+    "reservePersonnel": 3706,
+    "tanks": 12,
+    "aircraft": 16,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "PAK": {
+    "defenseBudget": 94038781963,
+    "activePersonnel": 144711,
+    "reservePersonnel": 116530,
+    "tanks": 2179,
+    "aircraft": 777,
+    "submarines": 5,
+    "nuclearWarheads": 3996,
+    "stealthFighters": 38
+  },
+  "PLW": {
+    "defenseBudget": 8826608,
+    "activePersonnel": 34,
+    "reservePersonnel": 13,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "PSE": {
+    "defenseBudget": 550897198,
+    "activePersonnel": 9641,
+    "reservePersonnel": 6728,
+    "tanks": 9,
+    "aircraft": 26,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "PAN": {
+    "defenseBudget": 2299625639,
+    "activePersonnel": 4961,
+    "reservePersonnel": 3240,
+    "tanks": 25,
+    "aircraft": 14,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "PNG": {
+    "defenseBudget": 2825903298,
+    "activePersonnel": 6462,
+    "reservePersonnel": 2962,
+    "tanks": 89,
+    "aircraft": 20,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "PRY": {
+    "defenseBudget": 2523177839,
+    "activePersonnel": 5321,
+    "reservePersonnel": 1707,
+    "tanks": 38,
+    "aircraft": 18,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "PER": {
+    "defenseBudget": 11233444849,
+    "activePersonnel": 26170,
+    "reservePersonnel": 5662,
+    "tanks": 205,
+    "aircraft": 43,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "PHL": {
+    "defenseBudget": 12137013856,
+    "activePersonnel": 104130,
+    "reservePersonnel": 65670,
+    "tanks": 747,
+    "aircraft": 223,
+    "submarines": 10,
+    "nuclearWarheads": 0,
+    "stealthFighters": 11
+  },
+  "PCN": {
+    "defenseBudget": 11571,
+    "activePersonnel": 0,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "POL": {
+    "defenseBudget": 12951250500,
+    "activePersonnel": 24817,
+    "reservePersonnel": 24381,
+    "tanks": 272,
+    "aircraft": 153,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 7
+  },
+  "PRT": {
+    "defenseBudget": 3308077419,
+    "activePersonnel": 23408,
+    "reservePersonnel": 14110,
+    "tanks": 89,
+    "aircraft": 34,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "PRI": {
+    "defenseBudget": 1356223208,
+    "activePersonnel": 7042,
+    "reservePersonnel": 974,
+    "tanks": 13,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "QAT": {
+    "defenseBudget": 1605164150,
+    "activePersonnel": 3965,
+    "reservePersonnel": 922,
+    "tanks": 22,
+    "aircraft": 11,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "UNK": {
+    "defenseBudget": 656443598,
+    "activePersonnel": 3720,
+    "reservePersonnel": 2296,
+    "tanks": 17,
+    "aircraft": 8,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "REU": {
+    "defenseBudget": 482947256,
+    "activePersonnel": 1340,
+    "reservePersonnel": 127,
+    "tanks": 8,
+    "aircraft": 4,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ROU": {
+    "defenseBudget": 4692344449,
+    "activePersonnel": 26514,
+    "reservePersonnel": 21289,
+    "tanks": 40,
+    "aircraft": 64,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "RUS": {
+    "defenseBudget": 86400000000,
+    "activePersonnel": 1320000,
+    "reservePersonnel": 2000000,
+    "tanks": 12566,
+    "aircraft": 4182,
+    "submarines": 70,
+    "nuclearWarheads": 5977,
+    "stealthFighters": 20
+  },
+  "RWA": {
+    "defenseBudget": 5529570760,
+    "activePersonnel": 12799,
+    "reservePersonnel": 9117,
+    "tanks": 128,
+    "aircraft": 55,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "BLM": {
+    "defenseBudget": 1108427,
+    "activePersonnel": 10,
+    "reservePersonnel": 4,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SHN": {
+    "defenseBudget": 1641349,
+    "activePersonnel": 2,
+    "reservePersonnel": 1,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "KNA": {
+    "defenseBudget": 13729936,
+    "activePersonnel": 47,
+    "reservePersonnel": 17,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "LCA": {
+    "defenseBudget": 71054653,
+    "activePersonnel": 419,
+    "reservePersonnel": 287,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "MAF": {
+    "defenseBudget": 9457153,
+    "activePersonnel": 57,
+    "reservePersonnel": 5,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SPM": {
+    "defenseBudget": 2859247,
+    "activePersonnel": 11,
+    "reservePersonnel": 4,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "VCT": {
+    "defenseBudget": 65342903,
+    "activePersonnel": 255,
+    "reservePersonnel": 250,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "WSM": {
+    "defenseBudget": 109890000,
+    "activePersonnel": 343,
+    "reservePersonnel": 23,
+    "tanks": 1,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SMR": {
+    "defenseBudget": 16539991,
+    "activePersonnel": 36,
+    "reservePersonnel": 23,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "STP": {
+    "defenseBudget": 83073701,
+    "activePersonnel": 517,
+    "reservePersonnel": 514,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SAU": {
+    "defenseBudget": 12339908986,
+    "activePersonnel": 54696,
+    "reservePersonnel": 30868,
+    "tanks": 340,
+    "aircraft": 115,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 5
+  },
+  "SEN": {
+    "defenseBudget": 2103573956,
+    "activePersonnel": 39618,
+    "reservePersonnel": 23391,
+    "tanks": 169,
+    "aircraft": 75,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "SRB": {
+    "defenseBudget": 1979046109,
+    "activePersonnel": 17207,
+    "reservePersonnel": 4827,
+    "tanks": 27,
+    "aircraft": 8,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SYC": {
+    "defenseBudget": 27870125,
+    "activePersonnel": 152,
+    "reservePersonnel": 19,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SLE": {
+    "defenseBudget": 4155126595,
+    "activePersonnel": 10178,
+    "reservePersonnel": 5227,
+    "tanks": 76,
+    "aircraft": 11,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SGP": {
+    "defenseBudget": 1684782268,
+    "activePersonnel": 10666,
+    "reservePersonnel": 10423,
+    "tanks": 42,
+    "aircraft": 27,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "SXM": {
+    "defenseBudget": 16616348,
+    "activePersonnel": 62,
+    "reservePersonnel": 18,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SVK": {
+    "defenseBudget": 983668590,
+    "activePersonnel": 12049,
+    "reservePersonnel": 10124,
+    "tanks": 21,
+    "aircraft": 7,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SVN": {
+    "defenseBudget": 892844287,
+    "activePersonnel": 1238,
+    "reservePersonnel": 296,
+    "tanks": 15,
+    "aircraft": 9,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SLB": {
+    "defenseBudget": 378776732,
+    "activePersonnel": 759,
+    "reservePersonnel": 446,
+    "tanks": 1,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SOM": {
+    "defenseBudget": 2373512427,
+    "activePersonnel": 17414,
+    "reservePersonnel": 14401,
+    "tanks": 152,
+    "aircraft": 22,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "ZAF": {
+    "defenseBudget": 14881098893,
+    "activePersonnel": 134054,
+    "reservePersonnel": 35751,
+    "tanks": 378,
+    "aircraft": 296,
+    "submarines": 5,
+    "nuclearWarheads": 0,
+    "stealthFighters": 14
+  },
+  "SGS": {
+    "defenseBudget": 5196,
+    "activePersonnel": 0,
+    "reservePersonnel": 0,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "KOR": {
+    "defenseBudget": 28336889264,
+    "activePersonnel": 88488,
+    "reservePersonnel": 5046,
+    "tanks": 511,
+    "aircraft": 123,
+    "submarines": 4,
+    "nuclearWarheads": 0,
+    "stealthFighters": 6
+  },
+  "SSD": {
+    "defenseBudget": 3973182648,
+    "activePersonnel": 12307,
+    "reservePersonnel": 4396,
+    "tanks": 61,
+    "aircraft": 36,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "ESP": {
+    "defenseBudget": 28237087785,
+    "activePersonnel": 27357,
+    "reservePersonnel": 14614,
+    "tanks": 376,
+    "aircraft": 140,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 7
+  },
+  "LKA": {
+    "defenseBudget": 4728406765,
+    "activePersonnel": 47886,
+    "reservePersonnel": 4864,
+    "tanks": 202,
+    "aircraft": 123,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 6
+  },
+  "SDN": {
+    "defenseBudget": 15981338913,
+    "activePersonnel": 47233,
+    "reservePersonnel": 38164,
+    "tanks": 455,
+    "aircraft": 95,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "SUR": {
+    "defenseBudget": 316620552,
+    "activePersonnel": 1142,
+    "reservePersonnel": 420,
+    "tanks": 4,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SJM": {
+    "defenseBudget": 1013575,
+    "activePersonnel": 5,
+    "reservePersonnel": 4,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SWZ": {
+    "defenseBudget": 673999812,
+    "activePersonnel": 2853,
+    "reservePersonnel": 2062,
+    "tanks": 10,
+    "aircraft": 5,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SWE": {
+    "defenseBudget": 2551646119,
+    "activePersonnel": 15579,
+    "reservePersonnel": 8726,
+    "tanks": 20,
+    "aircraft": 54,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "CHE": {
+    "defenseBudget": 1534295407,
+    "activePersonnel": 18270,
+    "reservePersonnel": 11741,
+    "tanks": 41,
+    "aircraft": 16,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "SYR": {
+    "defenseBudget": 5334212289,
+    "activePersonnel": 14214,
+    "reservePersonnel": 9523,
+    "tanks": 190,
+    "aircraft": 85,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "TWN": {
+    "defenseBudget": 11834752706,
+    "activePersonnel": 47687,
+    "reservePersonnel": 6576,
+    "tanks": 64,
+    "aircraft": 74,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 3
+  },
+  "TJK": {
+    "defenseBudget": 2788109876,
+    "activePersonnel": 21140,
+    "reservePersonnel": 4559,
+    "tanks": 80,
+    "aircraft": 24,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "TZA": {
+    "defenseBudget": 7305942533,
+    "activePersonnel": 134241,
+    "reservePersonnel": 115605,
+    "tanks": 533,
+    "aircraft": 227,
+    "submarines": 3,
+    "nuclearWarheads": 0,
+    "stealthFighters": 11
+  },
+  "THA": {
+    "defenseBudget": 30926688161,
+    "activePersonnel": 36198,
+    "reservePersonnel": 20217,
+    "tanks": 297,
+    "aircraft": 160,
+    "submarines": 4,
+    "nuclearWarheads": 0,
+    "stealthFighters": 8
+  },
+  "TLS": {
+    "defenseBudget": 164565440,
+    "activePersonnel": 1738,
+    "reservePersonnel": 128,
+    "tanks": 9,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TGO": {
+    "defenseBudget": 2261758713,
+    "activePersonnel": 9808,
+    "reservePersonnel": 3016,
+    "tanks": 67,
+    "aircraft": 33,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "TKL": {
+    "defenseBudget": 556432,
+    "activePersonnel": 2,
+    "reservePersonnel": 1,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TON": {
+    "defenseBudget": 25714470,
+    "activePersonnel": 232,
+    "reservePersonnel": 61,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TTO": {
+    "defenseBudget": 528320244,
+    "activePersonnel": 2960,
+    "reservePersonnel": 69,
+    "tanks": 2,
+    "aircraft": 6,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TUN": {
+    "defenseBudget": 3893820704,
+    "activePersonnel": 18629,
+    "reservePersonnel": 17039,
+    "tanks": 116,
+    "aircraft": 56,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 2
+  },
+  "TUR": {
+    "defenseBudget": 15800000000,
+    "activePersonnel": 425000,
+    "reservePersonnel": 200000,
+    "tanks": 2229,
+    "aircraft": 1057,
+    "submarines": 12,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TKM": {
+    "defenseBudget": 1113630376,
+    "activePersonnel": 14686,
+    "reservePersonnel": 1619,
+    "tanks": 27,
+    "aircraft": 22,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "TCA": {
+    "defenseBudget": 4028657,
+    "activePersonnel": 60,
+    "reservePersonnel": 29,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "TUV": {
+    "defenseBudget": 2396411,
+    "activePersonnel": 29,
+    "reservePersonnel": 28,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "UGA": {
+    "defenseBudget": 10979643573,
+    "activePersonnel": 96355,
+    "reservePersonnel": 55859,
+    "tanks": 329,
+    "aircraft": 103,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 5
+  },
+  "UKR": {
+    "defenseBudget": 13041373973,
+    "activePersonnel": 97489,
+    "reservePersonnel": 23006,
+    "tanks": 60,
+    "aircraft": 188,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 9
+  },
+  "ARE": {
+    "defenseBudget": 4250324143,
+    "activePersonnel": 7089,
+    "reservePersonnel": 3769,
+    "tanks": 105,
+    "aircraft": 25,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  },
+  "GBR": {
+    "defenseBudget": 22894699102,
+    "activePersonnel": 153336,
+    "reservePersonnel": 122848,
+    "tanks": 619,
+    "aircraft": 239,
+    "submarines": 0,
+    "nuclearWarheads": 1169,
+    "stealthFighters": 11
+  },
+  "USA": {
+    "defenseBudget": 816000000000,
+    "activePersonnel": 1390000,
+    "reservePersonnel": 442000,
+    "tanks": 5500,
+    "aircraft": 13300,
+    "submarines": 68,
+    "nuclearWarheads": 5428,
+    "stealthFighters": 450
+  },
+  "URY": {
+    "defenseBudget": 764593499,
+    "activePersonnel": 5616,
+    "reservePersonnel": 1903,
+    "tanks": 7,
+    "aircraft": 3,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "UZB": {
+    "defenseBudget": 16803367279,
+    "activePersonnel": 69150,
+    "reservePersonnel": 39106,
+    "tanks": 201,
+    "aircraft": 123,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 6
+  },
+  "VUT": {
+    "defenseBudget": 182203257,
+    "activePersonnel": 510,
+    "reservePersonnel": 361,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "VEN": {
+    "defenseBudget": 5095195273,
+    "activePersonnel": 40618,
+    "reservePersonnel": 35710,
+    "tanks": 273,
+    "aircraft": 133,
+    "submarines": 2,
+    "nuclearWarheads": 0,
+    "stealthFighters": 6
+  },
+  "VNM": {
+    "defenseBudget": 16641341728,
+    "activePersonnel": 234094,
+    "reservePersonnel": 122779,
+    "tanks": 284,
+    "aircraft": 297,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 14
+  },
+  "WLF": {
+    "defenseBudget": 3763185,
+    "activePersonnel": 26,
+    "reservePersonnel": 20,
+    "tanks": 0,
+    "aircraft": 0,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "ESH": {
+    "defenseBudget": 278009371,
+    "activePersonnel": 474,
+    "reservePersonnel": 209,
+    "tanks": 0,
+    "aircraft": 2,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 0
+  },
+  "YEM": {
+    "defenseBudget": 5717770061,
+    "activePersonnel": 56852,
+    "reservePersonnel": 52228,
+    "tanks": 144,
+    "aircraft": 103,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 5
+  },
+  "ZMB": {
+    "defenseBudget": 1950877527,
+    "activePersonnel": 26212,
+    "reservePersonnel": 4538,
+    "tanks": 134,
+    "aircraft": 93,
+    "submarines": 0,
+    "nuclearWarheads": 0,
+    "stealthFighters": 4
+  },
+  "ZWE": {
+    "defenseBudget": 2223623019,
+    "activePersonnel": 15168,
+    "reservePersonnel": 354,
+    "tanks": 89,
+    "aircraft": 24,
+    "submarines": 1,
+    "nuclearWarheads": 0,
+    "stealthFighters": 1
+  }
+}
